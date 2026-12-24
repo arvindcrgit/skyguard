@@ -1,0 +1,6 @@
+* text=auto
+*.slx binary
+*.mat binary
+*.pdf binary
+*.png binary
+*.mp4 binary

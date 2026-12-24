@@ -1,0 +1,22 @@
+# C++ build output
+build/
+out/
+
+# MATLAB and Simulink generated files
+slprj/
+*.slxc
+*.asv
+*.autosave
+*.mex*
+*_grt_rtw/
+*_ert_rtw/
+
+# Raw simulation data is large. Commit plots and summaries instead.
+results/**/*.mat
+
+# Editors and operating systems
+.vscode/
+.vs/
+.idea/
+.DS_Store
+Thumbs.db
